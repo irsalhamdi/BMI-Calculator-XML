@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="label_tombol">Tekan Saya</string>
+    <string name="hint_nama">Masukkan nama Anda</string>
+    <string name="sapaan_hasil">Halo, %1$s!</string>
+    <string name="your_bmi_is_2f">Your BMI is %.2f</string>
+</resources>
